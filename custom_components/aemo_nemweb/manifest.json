@@ -1,12 +1,12 @@
 {
   "domain": "aemo_nemweb",
   "name": "AEMO NEMWEB",
-  "codeowners": ["CLAUDE"],
+  "codeowners": ["@Cadenzard"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/pvandenh/aemo_nemweb",
+  "documentation": "https://github.com/Cadenzard/aemo_nemweb_HA",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/pvandenh/aemo_nemweb/issues",
+  "issue_tracker": "https://github.com/Cadenzard/aemo_nemweb_HA/issues",
   "requirements": ["aiohttp>=3.8.0"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

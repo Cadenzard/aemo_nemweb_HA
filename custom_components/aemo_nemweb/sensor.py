@@ -146,7 +146,7 @@ class AEMORealtimePriceSensor(AEMOBaseSensor):
     """Sensor for real-time price from DISPATCH files (fastest updates)."""
 
     _attr_native_unit_of_measurement = "$/kWh"
-    _attr_device_class = SensorDeviceClass.MONETARY
+    _attr_device_class = None
     _attr_state_class = SensorStateClass.MEASUREMENT  # FIXED: Added for proper statistics
     _attr_icon = "mdi:lightning-bolt"
     _attr_suggested_display_precision = 4  # FIXED: Show 4 decimal places
@@ -219,7 +219,7 @@ class AEMO5MinForecastSensor(AEMOBaseSensor):
     """Sensor for 5-minute price forecast."""
 
     _attr_native_unit_of_measurement = "$/kWh"
-    _attr_device_class = SensorDeviceClass.MONETARY
+    _attr_device_class = None
     _attr_state_class = SensorStateClass.MEASUREMENT  # FIXED: Added
     _attr_icon = "mdi:chart-line"
     _attr_suggested_display_precision = 4  # FIXED: Added
@@ -307,7 +307,7 @@ class AEMOPredispatchForecastSensor(AEMOBaseSensor):
     """Sensor for 30-minute Predispatch forecast."""
 
     _attr_native_unit_of_measurement = "$/kWh"
-    _attr_device_class = SensorDeviceClass.MONETARY
+    _attr_device_class = None
     _attr_state_class = SensorStateClass.MEASUREMENT  # FIXED: Added
     _attr_icon = "mdi:chart-timeline-variant"
     _attr_suggested_display_precision = 4  # FIXED: Added
